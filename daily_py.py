@@ -2211,3 +2211,87 @@
 # Class Attribute :- A normal variable created inside a class is a class attribute and thats it.
 # instance Attribute :- A Attribute created using an instance like self.name, self.age etc. it is known as instance attribute.
 
+# class Animal :
+#     name = "lion"     # class Attribute 
+
+#     def __init__(self,age):
+#         self.age = age   # instance attribute, self ki wajh se isko instance attribute bolte he ,
+#         # self hamare object ke instance ko target karta he our uski location ko target karta he 
+
+
+# Types of Method 
+# Instance Method :- An instance method works with instance(object) of the class. The method can access and modify instance attribute.
+
+# class Animal:
+#     name = 'lion'   # class Attribute
+
+#     def __init__(self,age):
+#         self.age = age    # instance attribute
+
+#     def show(self):    # yeh instance method ban gya kyoki hamne self ko use kiya he 
+#         print("What is this")
+
+
+# Class Method :- This method works with th class itself it will not target the instance(object). we have to use @classmethod decotor 
+# for creating the class method and it  takes cls as their first parameter. 
+
+# class Animal:
+#     name = 'preet'   # class attribute
+
+#     def __init__(self,age):    # instance attribute
+#         self.age = age   # instance attirbute
+
+#     def show(self):          # yeh instance method ban gya kyoki hamne self ko use kiya he 
+#         print(f"What is you age : {self.age}")
+
+#     @classmethod
+#     def hello(cls):    # cls target karta he Animal class ki location ko target karta he 
+#         print("describe the Data Science Course") 
+
+
+# Static Method :- this method doesn't access class or instance directly it also uses a decorator @staticmethod it 
+# just acts like a regular function placed inside a class.
+
+# class Animal:
+
+#     name = 'Preet'   # class attribute
+
+#     def __init__(self,age):      # instance attribute  
+#         self.age = age     
+
+#     def show(self):      # yeh instance method ban gya kyoki hamne self ko use kiya he 
+#         print(f"Your age is : {self.age}")
+
+#     @classmethod
+#     def hello(cls):     # cls target karta he animal class ki location ko target karta he , cls object ko target nahi karta he
+#         print('Describe the data science course')
+
+#     @staticmethod
+#     def static():
+#         print("How are you")
+
+# obj = Animal(11)     # 11 is age of animal
+
+# obj.show()     # instance method ko call kar sakta hu
+# obj.hello()      # classmethod run hoga 
+# obj.static()
+# agar show ko bina self ke run karte ho toh usme error aayega 
+
+
+#Inheritance
+# In general terms inheritance means property or any possession that comes to an heir.
+# it works between classes.
+# benifits of using ingeritance is :
+# code reusablity
+# organized structure 
+# easy to maintain and extend
+
+class Factorymumbai:     # parent class / superclass
+    a = 'i am an attribute mentioned inside factory'
+    def hello(self):
+        print('hello i am a method mentioned inside factory')
+
+class Factorypune(Factorymumbai):     # child class   /  subclass
+# class create karte ho toh usme , parameter accept nahi karte ho direct class accept karte ho
+# iss me factory ko inherit kar liya ,
+    pass
