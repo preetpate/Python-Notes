@@ -61,3 +61,44 @@
 # print(type(b))        # <class 'float'>
 
 # COMPLEX
+# Sirf (j) hi use kar sakte ho
+# complex ek built-in data type he, joh complex number ko store karne me use hota he 
+# a = 12j
+
+# print(type(a))         # <class 'complex'>
+
+# STRING
+# This is used to store anything in python, literally anything that are available on your keyword.
+# [' '] our [" "] dono aap use kar sakte ho 
+
+# st = 'Preet patel 1811'
+
+# print(type(st))        # <class 'str'>
+
+# BOOLEAN
+# this is the data type which will and always give the result or true and false.
+
+# a = True
+# print(type(a))         #   <class 'bool'>
+
+
+
+""" String """
+# the string take more space than other data types like int, float etc.
+# UNICODE
+# charcter to unicode
+
+a = 'A'
+print(ord(a))      # 65
+
+b = 'a'
+print(ord(b))      # 97
+
+# unicode to charcter
+
+a = 98
+print(chr(a))      # b
+
+b = 65
+print(chr(b))      # A
+
