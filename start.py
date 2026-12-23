@@ -132,26 +132,95 @@
 # [start : stop : step]
 # slice 1 stem kam jata he , means menhe name liye preet , 1 set 4 tak likhu toh ans [ree] aayega 1 stem kam jayega 
 
-a = 'My name is preet patel'
-print(a[1:9:2])    # ynm
+# a = 'My name is preet patel'
+# print(a[1:9:2])    # ynm
 
-b = "Preet patel"
-print(b[3:5])    # et  
+# b = "Preet patel"
+# print(b[3:5])    # et  
 
-c = 'I am learning data science'
-print(c[:12:2])    # Ia eri
+# c = 'I am learning data science'
+# print(c[:12:2])    # Ia eri
 
-d = "Preet patel"
-print(d[::-1])     # letap teerP
+# d = "Preet patel"
+# print(d[::-1])     # letap teerP
 
-e = 'data science'
-print(e[5::-2])     # saa
+# e = 'data science'
+# print(e[5::-2])     # saa
 
-f = 'pragati leaning DA'
-print(f[14:8:-1])    # gninae
+# f = 'pragati leaning DA'
+# print(f[14:8:-1])    # gninae
 
-g = 'data science'
-print(g[8:2:-2])   # ec
+# g = 'data science'
+# print(g[8:2:-2])   # ec
 
-h = 'preet patel'
-print(h[8:2:-2])    # tpt
+# h = 'preet patel'
+# print(h[8:2:-2])    # tpt
+
+# i = 'pragati is inteligent girl'
+# print(i[15:2:-1])     # letni si itag
+
+
+# TYPE CONVERSION
+# INT()
+# FLOAT()
+# STR()
+# BOOL()
+
+# a = 12
+# print(type(a))     # <class 'int'>
+
+# a = 12
+# a = str(a)
+# print(type(a))     # <class 'str'>
+
+
+# a = "12"
+# print(type(a))       # <class 'str'>
+
+# a = "18"
+# a = int(a)
+# print(type(a))       # <class 'int'>
+
+
+# a = 2.14
+# print(type(a))       # <class 'float'>
+
+# a = 3.14
+# a = bool(a)
+# print(type(a))         # <class 'bool'>
+
+
+# a = True
+# print(type(a))        # <class 'bool'>
+
+# a = True
+# a = float(a)
+# print(type(a))        # <class 'float'>
+
+
+# 7 false value in bool
+# False , 0 , 0.0 , " " , () , {} , []
+
+# a = 15
+# print(bool(a))       # True
+
+# b = -21
+# print(bool(b))       # True
+
+# c = 0
+# print(bool(c))       # False
+
+# d = {}
+# print(bool(d))        # False
+
+
+# There are two types of type conversion
+
+# Implicit type conversion
+# explicit type conversion
+
+# a = 12
+# print(12/3)    # 4.0       # implicit type conversion
+
+# a = 12
+# print(12//3)    # 4       # explicit type conversion
