@@ -88,17 +88,70 @@
 # UNICODE
 # charcter to unicode
 
-a = 'A'
-print(ord(a))      # 65
+# a = 'A'
+# print(ord(a))      # 65
 
-b = 'a'
-print(ord(b))      # 97
+# b = 'a'
+# print(ord(b))      # 97
 
-# unicode to charcter
+# # unicode to charcter
 
-a = 98
-print(chr(a))      # b
+# a = 98
+# print(chr(a))      # b
 
-b = 65
-print(chr(b))      # A
+# b = 65
+# print(chr(b))      # A
 
+# STRING INDEXING 
+# indexing starting from 0 and goes till the number of charcters you have
+
+# a = 'Data Science'
+# print(a[1])      # a
+
+# b = 'Preet Patel'
+# print(b[4])      # t
+# if menhe name preet liya or indexing 5 lagai toh error aayegi
+
+# nagative indexing 
+# a = "Data science"
+# print(a[-2])    # c
+
+# b = 'Data'
+# print(b[-4])    # D
+
+# both indexing in one line, multiline indexing kar sakte he  
+
+# a = 'preet patel'
+# print(a[-1], a[2])     # l , e
+
+# b = 'Data science course'
+# print(a[3],a[-4],a[8],a[-9])     # e a t e
+
+
+#  STRING SLICING
+# [start : stop : step]
+# slice 1 stem kam jata he , means menhe name liye preet , 1 set 4 tak likhu toh ans [ree] aayega 1 stem kam jayega 
+
+a = 'My name is preet patel'
+print(a[1:9:2])    # ynm
+
+b = "Preet patel"
+print(b[3:5])    # et  
+
+c = 'I am learning data science'
+print(c[:12:2])    # Ia eri
+
+d = "Preet patel"
+print(d[::-1])     # letap teerP
+
+e = 'data science'
+print(e[5::-2])     # saa
+
+f = 'pragati leaning DA'
+print(f[14:8:-1])    # gninae
+
+g = 'data science'
+print(g[8:2:-2])   # ec
+
+h = 'preet patel'
+print(h[8:2:-2])    # tpt
