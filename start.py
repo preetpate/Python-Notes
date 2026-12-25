@@ -224,3 +224,10 @@
 
 # a = 12
 # print(12//3)    # 4       # explicit type conversion
+
+# INPUT and OUPTUP
+
+name = 'Preet'
+age = 20
+
+print(name, age)
