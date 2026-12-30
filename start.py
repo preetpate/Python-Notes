@@ -227,7 +227,39 @@
 
 # INPUT and OUPTUP
 
-name = 'Preet'
-age = 20
+# name = 'Preet'
+# age = 20
+# print(name, age)   # output
 
-print(name, age)
+# name = 'Tirht'
+# age = '21'
+# print(name , age)    # Tirht 21
+
+# name = 'Tirht'
+# age = '21'
+# print(name + age)     # Tirht21
+
+# name = 'Tirht'
+# age = 21
+# print(name + age)    # error , kyoki string our int ka addition nahi ho sakta
+
+
+# Formating string
+# name = 'preet'
+# age = 20
+# print(f"My name is {name}, and my age is {age}")
+
+# name = 'preet'
+# age = 20
+# department = 'Coumputer'
+# print(f"My name is {name}, my age is {age} and department is {department}")
+
+
+# name = input("Enter Your Name :-")      # input
+# age = int(input("Enter Your Age :-"))
+# print(f"My name is {name} and my age is {age}")
+
+name = input("Enter your name :-")
+age = int(input("Enter your age :-"))
+department = input("Enter your department :-")
+print('Your name is',name,', age is',age,'and department is',department)
