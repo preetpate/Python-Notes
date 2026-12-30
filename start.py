@@ -244,6 +244,14 @@
 # print(name + age)    # error , kyoki string our int ka addition nahi ho sakta
 
 
+# Raw string 
+# preet = r'Preet Love Python'
+# print(preet)
+
+# p = r"I am learning data science cource"
+# print(p)
+
+
 # Formating string
 # name = 'preet'
 # age = 20
@@ -259,7 +267,141 @@
 # age = int(input("Enter Your Age :-"))
 # print(f"My name is {name} and my age is {age}")
 
-name = input("Enter your name :-")
-age = int(input("Enter your age :-"))
-department = input("Enter your department :-")
-print('Your name is',name,', age is',age,'and department is',department)
+# name = input("Enter your name :-")
+# age = int(input("Enter your age :-"))
+# department = input("Enter your department :-")
+# print('Your name is',name,', age is',age,'and department is',department)
+
+
+# questions 
+
+# accepts the numbers from users
+# p = int(input("Enter the numbers :-"))
+# print(p)
+
+# accepts the age from the user and print it
+# age = int(input("Enter your age :-"))
+# print(age)
+
+# department = input("Tell me your department :-")
+# print(f'Your deartment is {department}')
+
+
+# what are the operators 
+
+# Operators are symbols that perform operations on variables and values.
+
+# Arithmetic Operators
+# Arithmatic operators perform mathmatical operations
+
+# addition        =  +
+# subtraction     =  -
+# multiplication  =  *
+# division        =  /
+# floor division  =  //
+# modulus         =  % 
+# Exponention     =  **
+
+# a = 18
+# b = 6
+# print(a + b)     # 24
+# print(a - b)     # 12
+# print(a * b)     # 108
+# print(a / b)     # 3.0
+# print(b / a)     # 0.3333
+# print(a % b)     # 0
+# print(a // b)    # 3
+# print(a ** b)    # 34012224
+# print(3**3)        # 27
+
+
+# a = 11
+# b = 5
+# print(a + b)     # 16
+# print(a - b)     # 6
+# print(a * b)     # 55
+# print(a / b)     # 2.2
+# print(b / a)     # 0.4545
+# print(a % b)     # 1
+# print(a // b)    # 2
+# print(a ** b)    # 161051
+
+# print(18+30-10*2/2)     # 38.0
+# print(18+30-10*2//2)     # 38
+
+
+# Assignment Oerators
+# Assignment operators are used to assign values to variable.
+# python also provide compound assignment operators that perform operations 
+
+# Compound assignment operator
+# compound assignment operator combiens arithmetic operation with assignment.
+
+# add and assign       =  +=
+# subtract and assign  =  -=
+# multiply and assign  =  *=
+# divide and assign    =  /=
+# floor divide and assign  =  //=
+# modulus and  assign  =  %=
+# Exponentiation and assign = **=
+
+# a = 18
+# print(a + 18)     # 36
+
+# b = 11
+# print(b + a)      # 29
+
+# python line by line code ko run karta he 
+
+# a = 20
+# a = 40
+# print(a)     # 40
+
+# a = 11
+# a = a + 11
+# print(a)    # 22
+
+# a = 18 
+# a = a + 18    # 36
+# a = a + 18 + 6    # 54 + 6
+# print(a)      # 60
+
+# Compound assignment operations
+
+# a = 18
+# a += 30
+# print(a)     # 48
+
+# b = 11
+# b += 21
+# b += 11
+# print(b)    # 43
+
+# p = 18
+# p -= 11
+# print(p)     # 7
+
+# b = 10
+# b *= 2
+# print(b)     # 10
+
+# c = 15
+# c /= 3
+# print(c)     # 5.0
+
+# d = 20
+# d //= 5
+# print(d)     # 4
+
+# e = 21
+# e %= 10
+# print(e)     # 1
+
+
+# f = 11
+# f **= 2
+# print(f)     # 121
+
+
+# comparision operator
+# 
