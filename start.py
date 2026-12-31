@@ -413,3 +413,58 @@
 # >=  : Greater than or equl to
 # <=  : less than or equl to
 
+# ==   : double equl to
+# a = 18
+# b = 18
+# print(a == b)      # true
+
+# a = 18
+# b = 30
+# print(a == b)      # false
+
+# !=  : not equl to
+# a = 11
+# b = 11
+# print(a != b)     # false
+
+# a = 18
+# b = 11
+# print(a != b)     # true
+
+# >  : greater than
+# a = 11
+# b = 18
+# print(a>b)      # false
+
+# a = 18.1
+# b = 18
+# print(a>b)      # true
+
+# < : less than
+# a = 16
+# b = 16.1
+# print(a<b)      # true
+
+# a = 11
+# b = 11
+# print(a<b)      # false
+
+# >=  : greater than equl to
+# a = 12
+# b = 12
+# print(a >= b)     # true
+  
+# print(18 >= 31)    # false
+
+# print(18 >= 18)    # true
+
+# <=  : less than equl to
+# print(21 <= 44)     # true
+
+# print(18 <= 18)     # true
+ 
+# print(51 <= 11)     # false
+
+
+# comparison operators will work with numbers but you can use them with strings as well.
+# strings will be comparing the Ascii values of string.
