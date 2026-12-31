@@ -404,4 +404,12 @@
 
 
 # comparision operator
-# 
+# comparision operators, also called relational operators, are used to compare two values.
+
+# ==  : Double equl to
+# !=  : not equl to
+# >   : greater than
+# <   : less than 
+# >=  : Greater than or equl to
+# <=  : less than or equl to
+
