@@ -468,3 +468,8 @@
 
 # comparison operators will work with numbers but you can use them with strings as well.
 # strings will be comparing the Ascii values of string.
+
+print(ord('A'))    # 65
+print(ord('B'))    # 66
+
+print('A' > 'B')   # false
