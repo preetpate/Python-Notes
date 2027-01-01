@@ -469,7 +469,32 @@
 # comparison operators will work with numbers but you can use them with strings as well.
 # strings will be comparing the Ascii values of string.
 
-print(ord('A'))    # 65
-print(ord('B'))    # 66
+# print(ord('A'))    # 65   , 65 is askai value, # unicode
+# print(ord('B'))    # 66
 
-print('A' > 'B')   # false
+# print('A' > 'B')   # false
+
+# Multiple charcter
+
+# print('ABD' > 'ABC')    # true
+
+# print('ABC' > 'ABD')    # flase
+
+# print("ABC" < "ACB")    # true
+
+# print("RDC" < "AQR")    # false
+
+# print('abc' >= 'abc')   # true
+
+# print('abd' <= 'acb')     # true
+
+# string and integer ko compair nahi kar sakte 
+# print(57 > 'A')     
+
+
+# Logical operators
+# logical operators in python are used to combine multiple conditions and return a Boolean result(TRUE our FALSE)
+
+# AND :- Rrturn true if both condition are true
+# OR :- Return true if at least one codintion is true
+# Not :- Reverse the boolean value
